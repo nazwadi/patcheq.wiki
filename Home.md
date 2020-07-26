@@ -7,7 +7,7 @@ This is an archive/mirror of Everquest 1 patch messages.  The sidebar on the rig
 |2 |The Scars of Velious| December 2000 ||
 |3 |The Shadows of Luclin| December 2001 ||
 |4 |The Planes of Power| October 2002 ||
-|5 |The Legacy of Ykesha| February 2003 ||
+|5 |The Legacy of Ykesha| February 24 2003 |20030224|
 |6 |Lost Dungeons of Norrath| [[September 9, 2003]]|20030909|
 |7 |Gates of Discord| [[February 10, 2004]] |20040210|
 |8 |Omens of War| [[September 14, 2004]] |20040914|
