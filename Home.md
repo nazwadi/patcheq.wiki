@@ -24,7 +24,8 @@ This is an archive/mirror of Everquest 1 patch messages.  The sidebar on the rig
 |19 |Rain of Fear |November 2012 ||
 |20 |Call of the Forsaken |October 2013||
 |21 |The Darkened Sea |October 28 2014||
-|22 |The Broken Mirror |November 2015||
-|23 |Empires of Kunark |November 2016||
-|24 |Ring of Scale |December 2017||
-|25 |The Burning Lands |December 2018||
+|22 |The Broken Mirror |November 2015|20151118|
+|23 |Empires of Kunark |November 2016|20161116|
+|24 |Ring of Scale |December 2017|20171212|
+|25 |The Burning Lands |December 2018|20181211|
+|26 |Torment of Velious|December 2019|20191218|
