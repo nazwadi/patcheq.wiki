@@ -15,9 +15,9 @@ This is an archive/mirror of Everquest 1 patch messages.  The sidebar on the rig
 |10 | Depths of Darkhollow | September 2005 ||70|monster missions, spirit shrouds, evolving items|
 |11 |Prophecy of Ro | February 2006 ||70|Freeport revamped, North Ro revamped, Oasis/South Ro combined & revamped|
 |12 |The Serpent's Spine | September 2006||75|"rest/out-of-combat feature", Drakkin race, Crescent Reach becomes default starting city| 
-|13 |The Buried Sea | February 2007 ||75||
-|14 |Secrets of Faydwer | November 2007 ||80||
-|15 |Seeds of Destruction | October 2008||85||
+|13 |The Buried Sea | February 2007 ||75|Fellowships (chat, campfire, token to teleport to camp), Energeian power source, guild emblem/banner|
+|14 |Secrets of Faydwer | November 2007 ||80| Heroic items|
+|15 |Seeds of Destruction | October 2008||85| Mercenaries introduced|
 |16 |Underfoot |December 2009 ||85||
 |17 |House of Thule |October 2010 ||90||
 |18 |Veil of Alaris | November 2011||95||
