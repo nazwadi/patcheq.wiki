@@ -11,9 +11,9 @@ This is an archive/mirror of Everquest 1 patch messages.  The sidebar on the rig
 |6 |Lost Dungeons of Norrath| [[September 9, 2003]]|20030909|65| Wayfarers, Adventures, Augment item slots, Adventure Points|
 |7 |Gates of Discord| [[February 10, 2004]] |20040210|65| Berserker Class, Leadership AA, Tribute Master/Points, Taelosia continent|
 |8 |Omens of War| [[September 14, 2004]] |20040914|70|9th spell slot, voice macro, Tasks, New Tribute system, Epic 2.0, revamped Title system |
-|9 |Dragons of Norrath| [[February 15, 2005]] |20050215|70||
-|10 | Depths of Darkhollow | September 2005 ||70||
-|11 |Prophecy of Ro | February 2006 ||70||
+|9 |Dragons of Norrath| [[February 15, 2005]] |20050215|70|Revamped Lavastorm, Broodlands, crystals currency|
+|10 | Depths of Darkhollow | September 2005 ||70|monster missions, spirit shrouds, evolving items|
+|11 |Prophecy of Ro | February 2006 ||70|Freeport revamped, North Ro revamped, Oasis/South Ro combined & revamped|
 |12 |The Serpent's Spine | September 2006||75|| 
 |13 |The Buried Sea | February 2007 ||75||
 |14 |Secrets of Faydwer | November 2007 ||80||
