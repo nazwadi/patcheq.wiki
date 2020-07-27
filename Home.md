@@ -11,10 +11,10 @@ This is an archive/mirror of Everquest 1 patch messages.  The sidebar on the rig
 |6 |Lost Dungeons of Norrath| [[September 9, 2003]]|20030909|65| <ul><li>Wayfarers camps appear</li><li>LDoN Adventures in groups of 3 or more</li><li>New Augment slots for Items</li><li>Adventure Points</li></ul>|
 |7 |Gates of Discord| [[February 10, 2004]] |20040210|65| <ul><li>First fabled event</li><li>New class: Berserker</li><li>Leadership AA</li><li>Tribute System introduced</li><li>New continent: Taelosia</li></ul>|
 |8 |Omens of War| [[September 14, 2004]] |20040914|70|9th spell slot, voice macro, Tasks, New Tribute system, Epic 2.0, revamped Title system |
-|9 |Dragons of Norrath| [[February 15, 2005]] |20050215|70|Revamped Lavastorm, Broodlands, crystals currency|
-|10 | Depths of Darkhollow | September 2005 ||70|monster missions, spirit shrouds, evolving items|
-|11 |Prophecy of Ro | February 21 2006 |20060221|70|Freeport revamped, North Ro revamped, Oasis/South Ro combined & revamped|
-|12 |The Serpent's Spine | September 19 2006|20060919|75|"rest/out-of-combat feature", Drakkin race, Crescent Reach becomes default starting city| 
+|9 |Dragons of Norrath| [[February 15, 2005]] |20050215|70|<ul><li>Revamped Lavastorm, Nektulos Forest</li><li>New Barter System in Bazaar</li><li>Potion Belt, Bandolier Added</li><li>Guild Lobby & Guild Hall</li><li>Cultural Armor</li><li>"Intelligent" items</li><li>Radiant and Ebon Crystals added</li><li>DoN missions and camps</li></ul>|
+|10 | Depths of Darkhollow | September 13 2005 |20050913|70|<ul><li>Monster Missions</li><li>Spirit Shrouds</li><li>Evolving Items</li><li>Corathus Creep added off Nektulos Forest (entry to expansion zones)</li></ul>|
+|11 |Prophecy of Ro | February 21 2006 |20060221|70|<ul><li>Revamped Freeport, North Ro, Oasis/South Ro combined</li><li>More bank space</li></ul>|
+|12 |The Serpent's Spine | September 19 2006|20060919|75|<ul><li>Level cap increase to 75</li><li>New playable race: Drakkin</li><li>"rest/out-of-combat feature"</li><li>New City: Crescent Reach</li><li>All new zones added for levels 1-75</li></ul>| 
 |13 |The Buried Sea | February 13 2007 |20070213|75|Fellowships (chat, campfire, token to teleport to camp), Energeian power source, guild emblem/banner|
 |14 |Secrets of Faydwer | November 13 2007 |20071113|80| Heroic items|
 |15 |Seeds of Destruction | October 21 2008|20081021|85| Mercenaries introduced|
