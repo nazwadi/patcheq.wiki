@@ -2,11 +2,11 @@ This is an archive/mirror of Everquest 1 patch messages.  The sidebar on the rig
 
 | # | Release Title | Date |ISO 8601 | Level Cap | Highlights |
 |---|---------------|------|---------|-----------|------------|
-|0 |Classic |March 16 [[1999]]|19990316| 50 ||
-|1 |The Ruins of Kunark| March 2000 |  |60| Iksar race, Kunark continent |
-|2 |The Scars of Velious| December 2000 | |60| Velious continent |
-|3 |The Shadows of Luclin| December 2001 |  |60| Vah Shir race, Beastlord class, Mounts, AA, Nexus ports, Luclin moon |
-|4 |The Planes of Power| October 2002 |  |65| PoK & PoK books, Tiered flagging system for zones |
+|0 |Classic |March 16 [[1999]]|19990316| 50 | <ul><li>Added zones The Hole, Paineel, The Warrens, Stonebrunt Mountains</li><li>Erudite Shadowknights</li></ul>|
+|1 |The Ruins of Kunark| April 24 2000 | 20000424 |60| <ul><li>Level Cap increased to 60</li><li>Iksar becomes a playable race</li><li>Kunark continent</li><li>Epic Weapon 1.0 introduced</li></ul> |
+|2 |The Scars of Velious| December 5 2000 | 20001205 |60| <ul><li>Velious continent</li><li>Plane of Hate & Fear revamp</li></ul> |
+|3 |The Shadows of Luclin| December 4 2001 | 20011204 |60| <ul><li>New playable race Vah Shir</li><li>New Beastlord class</li><li>Mounts introduced</li><li>Alternative Advancement introduced</li><li>Nexus ports from wizard spires</li><li>New "continent" Luclin moon added</li><li>The Bazaar added</li></ul> |
+|4 |The Planes of Power| October 29 2002 | 200021029 |65| <ul><li>Plane of Knowledge & PoK book teleportation</li><li>Tiered flagging system for planes off PoK/PoT</li></ul> |
 |5 |The Legacy of Ykesha| February 24 2003 |20030224|65| Froglock race, Guild Management, Maps, Extra bank slots, shared bank slots, armor dye, Charm slots|
 |6 |Lost Dungeons of Norrath| [[September 9, 2003]]|20030909|65| Wayfarers, Adventures, Augment item slots, Adventure Points|
 |7 |Gates of Discord| [[February 10, 2004]] |20040210|65| Berserker Class, Leadership AA, Tribute Master/Points, Taelosia continent|
