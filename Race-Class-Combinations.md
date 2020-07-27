@@ -1,3 +1,6 @@
+## Erudite Shadowknights
+* Released live on February 2000 when Paineel opened
+
 ## Gnome Paladin/Shadowknight & Halfling Ranger/Paladin
 * These combinations were released live on March 19, 2002 (4 months after Shadows of Luclin which launched December 2001)
 * Reference: https://everquest.allakhazam.com/history/patches-2002-1.html
