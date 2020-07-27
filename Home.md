@@ -18,7 +18,7 @@ This is an archive/mirror of Everquest 1 patch messages.  The sidebar on the rig
 |13 |The Buried Sea | February 2007 ||75|Fellowships (chat, campfire, token to teleport to camp), Energeian power source, guild emblem/banner|
 |14 |Secrets of Faydwer | November 2007 ||80| Heroic items|
 |15 |Seeds of Destruction | October 2008||85| Mercenaries introduced|
-|16 |Underfoot |December 2009 ||85||
+|16 |Underfoot |December 2009 ||85| <ul><li> Underfoot itself</li><li>Expansion Progression Window: Players can now see how far they have gone through the expansion's progression and what is left to accomplish.</li><li>Achievement System: Players can now track and display their overall progress through the world of Norrath.</li><li>Focus Target Window: This separate window will allow players to add specific targets for easier party/raid monitoring and management.</li><li>New quests, spells, armor, and more new weapon models than any previous expansion.</li><li>13 new zones with brand new quests, raids, etc.</li><li>All Inclusive: The download-only expansion also contains all 15 previous expansions as well.|
 |17 |House of Thule |October 2010 ||90||
 |18 |Veil of Alaris | November 2011||95||
 |19 |Rain of Fear |November 2012 ||100||
