@@ -18,14 +18,14 @@ This is an archive/mirror of Everquest 1 patch messages.  The sidebar on the rig
 |13 |The Buried Sea | February 2007 ||75|Fellowships (chat, campfire, token to teleport to camp), Energeian power source, guild emblem/banner|
 |14 |Secrets of Faydwer | November 2007 ||80| Heroic items|
 |15 |Seeds of Destruction | October 2008||85| Mercenaries introduced|
-|16 |Underfoot |December 2009 ||85| <ul><li> Underfoot itself</li><li>Expansion Progression Window: Players can now see how far they have gone through the expansion's progression and what is left to accomplish.</li><li>Achievement System: Players can now track and display their overall progress through the world of Norrath.</li><li>Focus Target Window: This separate window will allow players to add specific targets for easier party/raid monitoring and management.</li><li>New quests, spells, armor, and more new weapon models than any previous expansion.</li><li>13 new zones with brand new quests, raids, etc.</li><li>All Inclusive: The download-only expansion also contains all 15 previous expansions as well.|
-|17 |House of Thule |October 2010 ||90||
-|18 |Veil of Alaris | November 2011||95||
-|19 |Rain of Fear |November 2012 ||100||
-|20 |Call of the Forsaken |October 2013||100||
-|21 |The Darkened Sea |October 28 2014||105||
+|16 |Underfoot |December 2009 ||85| <ul><li> Underfoot itself</li><li>Expansion Progression Window: Players can now see how far they have gone through the expansion's progression and what is left to accomplish.</li><li>Achievement System: Players can now track and display their overall progress through the world of Norrath.</li><li>Focus Target Window: This separate window will allow players to add specific targets for easier party/raid monitoring and management.</li><li>New quests, spells, armor, and more new weapon models than any previous expansion.</li><li>13 new zones with brand new quests, raids, etc.</li><li>All Inclusive: The download-only expansion also contains all 15 previous expansions as well.</li></ul>|
+|17 |House of Thule |October 2010 |20100812|90||
+|18 |Veil of Alaris | November 2011|20111115|95||
+|19 |Rain of Fear |November 2012 |20121128|100||
+|20 |Call of the Forsaken |October 2013|20131008|100||
+|21 |The Darkened Sea |October 28 2014|20141028|105||
 |22 |The Broken Mirror |November 2015|20151118|105||
 |23 |Empires of Kunark |November 2016|20161116|105||
-|24 |Ring of Scale |December 2017|20171212|110||
+|24 |Ring of Scale |December 2017|20171212|110|<ul><li>Adventure to Level 110</li><li>6 Expansion zones.</li><li>New Raids, Quests and Missions.</li><li>New Spells, Combat Abilities, and AAs.</li><li>New Collections.</li></ul>|
 |25 |The Burning Lands |December 2018|20181211|110||
 |26 |Torment of Velious|December 2019|20191218|115||
