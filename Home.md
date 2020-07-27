@@ -8,8 +8,8 @@ This is an archive/mirror of Everquest 1 patch messages.  The sidebar on the rig
 |3 |The Shadows of Luclin| December 4 2001 | 20011204 |60| <ul><li>New playable race Vah Shir</li><li>New Beastlord class</li><li>Mounts introduced</li><li>Alternative Advancement introduced</li><li>Nexus ports from wizard spires</li><li>New "continent" Luclin moon added</li><li>The Bazaar added</li></ul> |
 |4 |The Planes of Power| October 29 2002 | 200021029 |65| <ul><li>Plane of Knowledge & PoK book teleportation</li><li>Tiered flagging system for planes off PoK/PoT</li></ul> |
 |5 |The Legacy of Ykesha| February 24 2003 |20030224|65| <ul><li>New playable Froglock race</li><li>Guild Management Tools</li><li>Cartography (Maps) added</li><li>Extra bank slots</li><li>shared bank slots</li><li>Able to dye your armor</li><li>New Armor Slot: Charm</li></ul>|
-|6 |Lost Dungeons of Norrath| [[September 9, 2003]]|20030909|65| Wayfarers, Adventures, Augment item slots, Adventure Points|
-|7 |Gates of Discord| [[February 10, 2004]] |20040210|65| Berserker Class, Leadership AA, Tribute Master/Points, Taelosia continent|
+|6 |Lost Dungeons of Norrath| [[September 9, 2003]]|20030909|65| <ul><li>Wayfarers camps appear</li><li>LDoN Adventures in groups of 3 or more</li><li>New Augment slots for Items</li><li>Adventure Points</li></ul>|
+|7 |Gates of Discord| [[February 10, 2004]] |20040210|65| <ul><li>First fabled event</li><li>New class: Berserker</li><li>Leadership AA</li><li>Tribute System introduced</li><li>New continent: Taelosia</li></ul>|
 |8 |Omens of War| [[September 14, 2004]] |20040914|70|9th spell slot, voice macro, Tasks, New Tribute system, Epic 2.0, revamped Title system |
 |9 |Dragons of Norrath| [[February 15, 2005]] |20050215|70|Revamped Lavastorm, Broodlands, crystals currency|
 |10 | Depths of Darkhollow | September 2005 ||70|monster missions, spirit shrouds, evolving items|
